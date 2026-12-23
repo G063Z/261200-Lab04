@@ -25,6 +25,6 @@ public class Main {
         System.out.println(student3.getDetails()); // Expected: 165 (default, as 280 is invalid)
 
         // Display class statistics
-        System.out.println(HealthRecord.getClassDetails()); // Expected: tallest=165, shortest=55
+        System.out.println(HealthRecord.getClassDetails()); // Expected: tallest=165, shortest=55, average=113.33
     }
 }
